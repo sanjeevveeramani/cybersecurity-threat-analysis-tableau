@@ -85,14 +85,6 @@ Raw CSV Data
 │  - Aggregations                 │
 │  - Dashboards & charts          │
 └──────────────┬──────────────────┘
-               │
-               ▼
-┌─────────────────────────────────┐
-│  STAGE 4: Presentation          │
-│  (PowerPoint)                   │
-│  - Findings & visualizations    │
-│  - Summary & conclusions        │
-└─────────────────────────────────┘
 ```
 
 ---
