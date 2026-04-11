@@ -1,7 +1,6 @@
 # The Evolution of Global Cybersecurity Threats (2015–2024)
 
 **Author:** Sanjeev Veeramani  
-**Course:** Data Management 1 — Group Project & Course Exam 2025
 
 A data analytics project that examines a decade of global cybersecurity incidents across 10 countries and 7 industries. The project follows a complete data pipeline — from raw data sourcing through cleaning, transformation, enrichment, and visualization — using **Tableau Prep Builder**, **TabPy**, **Python**, and **Tableau Desktop**.
 
@@ -189,9 +188,6 @@ cybersecurity-threats-analysis/
 ├── scripts/
 │   ├── Tab_presentation1.py           # TabPy script — resolution time by year
 │   └── tabpy_ppt2.py                  # TabPy script — resolution time categories
-│
-└── presentation/
-    └── The_Evolution_of_Global_Cybersecurity_Threats.pptx   # Final presentation
 ```
 
 ---
